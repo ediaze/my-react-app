@@ -2,13 +2,7 @@
 import { useState } from 'react'; 
 import SearchBar from './SearchBar';
 import ProductTable from './ProductTable';
-
-interface Product {
-  category: string;
-  price: string;
-  stocked: boolean;
-  name: string;
-}
+import { Product } from '../types';
 
 interface FilterableProductTableProps {
   products: Product[];
