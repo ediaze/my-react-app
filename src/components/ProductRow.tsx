@@ -1,9 +1,4 @@
-interface Product {
-  category: string;
-  price: string;
-  stocked: boolean;
-  name: string;
-}
+import { Product } from '../types';
 
 interface ProductRowProps {
   product: Product;
